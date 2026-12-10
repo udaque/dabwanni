@@ -1,34 +1,33 @@
 ## 다봤니 데이터 갱신 결과
 
-전체 66.1분
+전체 33.3분
 
 | 단계 | 결과 | 새로 받음 | 빈 결과 | 실패 | 최신이라 건너뜀 | 시간(분) |
 |---|---|---|---|---|---|---|
-| catalog | ⏭ 건너뜀 |  |  |  |  |  |
-| wikidata | ❌ 실패 | 1 | 0 | 1 | 0 | 0.6 |
+| catalog | ✅ 성공 |  |  |  |  |  |
+| wikidata | ✅ 성공 | 3 | 0 | 0 | 0 | 0.8 |
 | syoboi | ⏭ 건너뜀 |  |  |  |  |  |
-| jawiki | ✅ 성공 | 15 | 8 | 0 | 2713 | 0.4 |
+| jawiki | ✅ 성공 | 3 | 3 | 0 | 2729 | 0.1 |
 | animethemes | ⏭ 건너뜀 |  |  |  |  |  |
-| tmdb | ✅ 성공 | 1980 | 38 | 0 | 4973 | 35.8 |
-| anilist | ✅ 성공 | 4 | 1 | 0 | 19173 | 0.4 |
-| anilist_people | ✅ 성공 | 1 | 0 | 0 | 0 | 0.0 |
-| music | ⏸ 일부 (다음에 이어 받음) | 55 | 298 | 0 | 14453 | 25.6 |
+| tmdb | ✅ 성공 | 903 | 38 | 0 | 6051 | 17.4 |
+| anilist | ✅ 성공 | 63 | 1 | 0 | 19115 | 10.5 |
+| anilist_people | ✅ 성공 | 0 | 0 | 0 | 0 | 0.0 |
+| music | ❌ 실패 | 0 | 0 | 0 | 0 | 0.1 |
 | anitabi | ⏭ 건너뜀 |  |  |  |  |  |
 | laftel | ⏭ 건너뜀 |  |  |  |  |  |
 | namu_live | ⏭ 건너뜀 |  |  |  |  |  |
 | youtube | ⏭ 건너뜀 | 0 | 0 | 0 | 0 | 0.0 |
-| kowiki | ✅ 성공 | 0 | 2 | 0 | 3577 | 0.0 |
-| thumbhash | ✅ 성공 | 0 | 0 | 0 | 256 | 0.0 |
+| kowiki | ✅ 성공 | 0 | 1 | 0 | 3579 | 0.0 |
+| thumbhash | ✅ 성공 | 2 | 0 | 0 | 254 | 0.0 |
 | namu | ⏭ 건너뜀 |  |  |  |  |  |
-| build | ✅ 성공 | 24267 | 0 | 0 | 0 |  |
+| build | ✅ 성공 | 24268 | 0 | 0 | 0 |  |
+| anilist_season | ✅ 성공 | 12 | 0 | 0 | 0 | 1.1 |
 
 ### 자세한 내용
-- **catalog** (⏭ 건너뜀): 1일 주기, 최근 성공 2026-12-08
-- **wikidata** (❌ 실패): 출처 오류: JSON이 아닌 응답: https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fmalp%20%3Fko%20%3Fja%20%3Fen%20%3Fbirth%20%3Fagko%20%3Fagja%20WHERE%20%7B%20%3Fi%20wdt%3AP4084%20%3Fmalp%20.%0A%20OPTIONAL%7B%3Fi%20rdfs%3Alabel%20%3Fko%20FILTER%28lang%28%3Fko%29%3D%22ko%22%29%7D%20OPTIONAL%7B%3Fi%20rdfs%3Alabel%20%3Fja%20FILTER%28lang%28%3Fja%29%3D%22ja%22%29%7D%0A%20OPTIONAL%7B%3Fi%20rdfs%3Alabel%20%3Fen%20FILTER%28lang%28%3Fen%29%3D%22en%22%29%7D%20OPTIONAL%7B%3Fi%20wdt%3AP569%20%3Fbirth%7D%0A%20OPTIONAL%7B%3Fi%20wdt%3AP1416%20%3Fag%20.%20OPTIONAL%7B%3Fag%20rdfs%3Alabel%20%3Fagko%20FILTER%28lang%28%3Fagko%29%3D%22ko%22%29%7D%20OPTIONAL%7B%3Fag%20rdfs%3Alabel%20%3Fagja%20FILTER%28lang%28%3Fagja%29%3D%22ja%22%29%7D%7D%20%7D%20LIMIT%2020000%20OFFSET%200 b'{\n  "head" : {\n    "vars" : [ "malp", "ko", "ja", "en", "birth", "agko", "agja" ]\n  },\n  "results" : {\n    "bindings" : '
-  - `people: SchemaError: JSON이 아닌 응답: https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fmalp%20%3Fko%20%3Fja%20%3Fen%20%3Fbirth%20%3Fagko%20%3Fagja%20WHERE%20%7B%20%3Fi%20`
 - **syoboi** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
 - **animethemes** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
-- **music** (⏸ 일부 (다음에 이어 받음)): 시간 예산 소진, 다음 실행에서 이어 받음
+- **music** (❌ 실패): 시험 요청 실패 (MusicBrainz 검색): https://musicbrainz.org/ws/2/release-group?fmt=json&limit=1&query=cowboy%20bebop 반복 실패: 503 {"error": "The MusicBrainz web server is currently busy. Please try again later."}
+
 - **anitabi** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
 - **laftel** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
 - **namu_live** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
