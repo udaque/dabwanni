@@ -1,6 +1,6 @@
 ## 다봤니 데이터 갱신 결과
 
-전체 26.8분
+전체 183.2분
 
 | 단계 | 결과 | 새로 받음 | 빈 결과 | 실패 | 최신이라 건너뜀 | 시간(분) |
 |---|---|---|---|---|---|---|
@@ -9,27 +9,27 @@
 | syoboi | ⏭ 건너뜀 |  |  |  |  |  |
 | jawiki | ✅ 성공 | 0 | 1 | 0 | 2734 | 0.0 |
 | animethemes | ⏭ 건너뜀 |  |  |  |  |  |
-| tmdb | ✅ 성공 | 1383 | 38 | 0 | 5572 | 20.6 |
-| anilist | ✅ 성공 | 3 | 1 | 0 | 19181 | 0.3 |
+| tmdb | ✅ 성공 | 18 | 38 | 0 | 6939 | 0.5 |
+| anilist | ✅ 성공 | 1726 | 1 | 0 | 17459 | 156.8 |
 | anilist_people | ✅ 성공 | 1 | 0 | 0 | 0 | 0.0 |
-| music | ❌ 실패 | 0 | 3 | 1 | 6991 | 0.5 |
+| music | ❌ 실패 | 16 | 72 | 1 | 9380 | 19.6 |
 | anitabi | ⏭ 건너뜀 |  |  |  |  |  |
 | laftel | ⏭ 건너뜀 |  |  |  |  |  |
 | namu_live | ⏭ 건너뜀 |  |  |  |  |  |
 | youtube | ⏭ 건너뜀 | 0 | 0 | 0 | 0 | 0.0 |
-| kowiki | ✅ 성공 | 1 | 6 | 0 | 3581 | 0.1 |
-| thumbhash | ✅ 성공 | 4 | 0 | 0 | 252 | 0.0 |
+| kowiki | ✅ 성공 | 0 | 1 | 0 | 3588 | 0.0 |
+| thumbhash | ✅ 성공 | 1 | 0 | 0 | 255 | 0.0 |
 | namu | ⏭ 건너뜀 |  |  |  |  |  |
-| build | ✅ 성공 | 24285 | 0 | 0 | 0 |  |
+| build | ✅ 성공 | 24293 | 0 | 0 | 0 |  |
 | anilist_season | ✅ 성공 | 12 | 0 | 0 | 0 | 1.1 |
 
 ### 자세한 내용
 - **wikidata** (⏭ 건너뜀): 7일 주기, 최근 성공 2026-12-10
 - **syoboi** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
 - **animethemes** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
-- **music** (❌ 실패): 출처 오류: https://musicbrainz.org/ws/2/release-group?fmt=json&limit=25&query=releasegroup%3A%22K-POP%20DEMON%20HUNTERS%22%20AND%20secondarytype%3Asoundtrack 반복 실패: 503 {"error": "The MusicBrainz web server is currently busy. Please try again later."}
+- **music** (❌ 실패): 출처 오류: https://musicbrainz.org/ws/2/release-group?fmt=json&limit=25&query=releasegroup%3A%22%E3%83%A1%E3%83%80%E3%83%AA%E3%82%B9%E3%83%88%22%20AND%20%28%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%20OR%20%22character%20song%22%20OR%20%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%BD%E3%83%B3%29 반복 실패: 503 {"error": "The MusicBrainz web server is currently busy. Please try again later."}
 
-  - `ki_49935: SourceDown: https://musicbrainz.org/ws/2/release-group?fmt=json&limit=25&query=releasegroup%3A%22K-POP%20DEMON%20HUNTERS%22%20AND%20secondarytype%3Asoundtrack 반복 실패: 503 {"`
+  - `a189275: SourceDown: https://musicbrainz.org/ws/2/release-group?fmt=json&limit=25&query=releasegroup%3A%22%E3%83%A1%E3%83%80%E3%83%AA%E3%82%B9%E3%83%88%22%20AND%20%28%E3%82%AD%E3%83`
 - **anitabi** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
 - **laftel** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
 - **namu_live** (⏭ 건너뜀): 집 PC에서 따로 실행 (home_syoboi.sh)
